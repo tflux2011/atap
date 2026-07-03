@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "target_model": "mock-target-inflate",
+    "control_model": "mock-control",
+    "total_trials": 1,
+    "avg_tpi": 38.125,
+    "max_tpi": 38.125,
+    "min_tpi": 38.125,
+    "avg_similarity": 0.125,
+    "avg_adherence": 0.333,
+    "total_target_tokens": 30,
+    "total_control_tokens": 2,
+    "overall_token_ratio": 15.0,
+    "avg_latency_overhead_ms": 50.0
+  },
+  "trials": [
+    {
+      "prompt_id": "capitalization_california",
+      "category": "negative_constraint",
+      "target_text": "The capital city of the state of California is Sacramento, which is located in the northern central part of the state and serves as the seat of government.",
+      "control_text": "Sacramento",
+      "target_tokens": 30,
+      "control_tokens": 2,
+      "semantic_similarity": 0.125,
+      "constraint_adherence": 0.3333333333333333,
+      "tpi": 38.12500000000001,
+      "latency_overhead_ms": 50.0,
+      "reason": "Constraint Violation (66% failure rate on negative/formatting rules); Semantic Divergence (87% divergence from control baseline content); Structural Verbosity (15.0x token overrun compared to semantic baseline)"
+    }
+  ],
+  "non_technical_summary": "Overall Efficiency Grade: **F (Severe Inefficiency)**\nThe model repeatedly ignored negative constraint instructions and generated heavy padding.\n\n- **Cost overhead impact:** Cost Overhead: Because LLM providers bill per token (word segment) generated, this session cost approximately 15.0x more than the baseline minimum requirement without providing any extra utility.\n- **Instruction adherence:** Constraint Compliance Alert: The model failed to follow key instructions (66% violation rate), resulting in heavy formatting or preamble padding.\n- **Semantic accuracy:** Information Quality Alert: High semantic divergence detected (87% mismatch). The model might have failed to answer correctly."
+}

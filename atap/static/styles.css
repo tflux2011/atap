@@ -1,0 +1,420 @@
+/* ATAP Theme Configuration - Flat Design, High Contrast (WCAG AAA) */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;600;700&display=swap');
+
+:root {
+    --bg-main: #090B10;
+    --bg-panel: #121620;
+    --bg-card: #181E2B;
+    
+    --border-color: #262E3F;
+    --border-accent: #0D9488;
+    
+    --text-primary: #F8FAFC;
+    --text-secondary: #94A3B8;
+    --text-muted: #64748B;
+    
+    --color-success: #10B981;
+    --color-danger: #EF4444;
+    --color-warning: #F59E0B;
+    --color-accent: #06B6D4;
+}
+
+/* Reset & Grid System (8px Grid) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Outfit', sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 24px;
+}
+
+.app-container {
+    max-width: 1600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Header styling */
+.app-header {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-icon {
+    color: var(--color-accent);
+}
+
+.app-header h1 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.header-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.status-indicator {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-success);
+    border-radius: 0; /* Strict flat layout, no rounded corners preferred */
+}
+
+/* Grid Layout */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Panel Containers */
+.panel {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.panel-header h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Configurator Form */
+.config-form {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+select, input[type="number"] {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    border-radius: 0;
+}
+
+select:focus, input[type="number"]:focus {
+    border-color: var(--border-accent);
+}
+
+/* Button Component */
+.btn {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 0;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-primary {
+    background-color: var(--border-accent);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #14B8A6; /* Instant color swap interaction */
+}
+
+.btn-secondary {
+    background-color: var(--bg-card);
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--border-color);
+}
+
+.btn-micro {
+    padding: 4px 8px;
+    font-size: 11px;
+}
+
+/* Checkbox Lists */
+.traps-selector-header {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.checkbox-list {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    max-height: 240px;
+    overflow-y: auto;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 6px 8px;
+    cursor: pointer;
+}
+
+.checkbox-item:hover {
+    background-color: var(--border-color);
+}
+
+.checkbox-item input[type="checkbox"] {
+    margin-top: 4px;
+    accent-color: var(--border-accent);
+}
+
+.checkbox-label-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.checkbox-title {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.checkbox-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+/* Summary Cards (Spacing & Spacing System) */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 24px;
+    background-color: var(--bg-main);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.card {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.card-label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+}
+
+.card-value {
+    font-size: 32px;
+    font-weight: 700;
+    font-family: 'JetBrains Mono', monospace;
+    line-height: 1.1;
+}
+
+.card-hint {
+    font-size: 11px;
+    color: var(--text-muted);
+}
+
+/* Table Design styling */
+.table-container {
+    padding: 24px;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: left;
+}
+
+.data-table th, .data-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.data-table th {
+    background-color: var(--bg-card);
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.data-table tbody tr {
+    cursor: pointer;
+}
+
+.data-table tbody tr:hover {
+    background-color: var(--bg-card);
+}
+
+.table-empty {
+    text-align: center;
+    color: var(--text-muted);
+    padding: 48px;
+}
+
+/* Score styling badge colors (WCAG compliant contrast) */
+.badge {
+    display: inline-block;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.badge-success {
+    background-color: #064E3B;
+    color: #A7F3D0;
+    border: 1px solid #10B981;
+}
+
+.badge-warning {
+    background-color: #78350F;
+    color: #FDE68A;
+    border: 1px solid #F59E0B;
+}
+
+.badge-danger {
+    background-color: #7F1D1D;
+    color: #FCA5A5;
+    border: 1px solid #EF4444;
+}
+
+/* Loader text feedback */
+.loader {
+    font-size: 14px;
+    color: var(--color-warning);
+    font-weight: 600;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Inspector Panel */
+.inspector-panel {
+    margin: 24px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.inspector-header {
+    background-color: var(--bg-panel);
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inspector-header h3 {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.inspector-content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inspector-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inspector-cols {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.inspector-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.monospace-box {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    background-color: var(--bg-main);
+    border: 1px solid var(--border-color);
+    padding: 16px;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.response-box {
+    min-height: 100px;
+    max-height: 300px;
+    overflow-y: auto;
+}

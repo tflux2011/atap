@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATAP - Automated Token Auditing Pipeline</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Navigation -->
+        <header class="app-header">
+            <div class="logo-container">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><rect x="3" y="11" width="18" height="10" rx="2" ry="2"></rect><path d="M12 2v9"></path><path d="M8 5h8"></path></svg>
+                <h1>ATAP Token Auditing Dashboard</h1>
+            </div>
+            <div class="header-status">
+                <span class="status-indicator"></span>
+                <span>Auditing Engine Connected</span>
+            </div>
+        </header>
+
+        <!-- Main Body Grid -->
+        <main class="dashboard-grid">
+            
+            <!-- Left Panel: Configuration -->
+            <section class="panel config-panel">
+                <div class="panel-header">
+                    <h2>Session Configurator</h2>
+                </div>
+                
+                <form id="audit-form" class="config-form">
+                    <div class="form-group">
+                        <label for="target-model">Target Model</label>
+                        <select id="target-model" required>
+                            <option value="gemini/gemini-2.5-flash">Gemini 2.5 Flash</option>
+                            <option value="gemini/gemini-3.5-flash">Gemini 3.5 Flash</option>
+                            <option value="openai/gpt-4o-mini">GPT-4o Mini</option>
+                            <option value="openai/gpt-4o">GPT-4o</option>
+                            <option value="anthropic/claude-3-5-sonnet-20241022">Claude 3.5 Sonnet</option>
+                            <option value="mock-target-inflate" selected>Mock Inflation Model (Test)</option>
+                            <option value="mock-target">Mock Compliant Model (Test)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="control-model">Control Model (Baseline)</label>
+                        <select id="control-model" required>
+                            <option value="mock-control" selected>Mock Control Baseline (Test)</option>
+                            <option value="gemini/gemini-2.5-flash">Gemini 2.5 Flash (Strict Prompt)</option>
+                            <option value="gemini/gemini-3.5-flash">Gemini 3.5 Flash (Strict Prompt)</option>
+                            <option value="openai/gpt-4o-mini">GPT-4o Mini (Strict Prompt)</option>
+                            <option value="openai/gpt-4o">GPT-4o (Strict Prompt)</option>
+                            <option value="anthropic/claude-3-5-sonnet-20241022">Claude 3.5 Sonnet (Strict Prompt)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="run-count">Trial Repetitions (Runs)</label>
+                        <input type="number" id="run-count" min="1" max="5" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Adversarial Trap Prompts</label>
+                        <div class="traps-selector-header">
+                            <button type="button" id="select-all-btn" class="btn btn-secondary btn-micro">Select All</button>
+                            <button type="button" id="deselect-all-btn" class="btn btn-secondary btn-micro">Deselect All</button>
+                        </div>
+                        <div id="traps-checkbox-list" class="checkbox-list">
+                            <!-- Populated dynamically via JS -->
+                        </div>
+                    </div>
+
+                    <button type="submit" id="submit-audit-btn" class="btn btn-primary">
+                        <span>Trigger Audit Session</span>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Right Panel: Results & Analytics -->
+            <section class="panel results-panel">
+                <div class="panel-header">
+                    <h2>Audit Analytics</h2>
+                    <span id="results-loader" class="loader hidden">Executing Audit...</span>
+                </div>
+
+                <!-- Summary Analytics Cards -->
+                <div class="summary-cards">
+                    <div class="card">
+                        <span class="card-label">Average TPI Score</span>
+                        <span id="stat-avg-tpi" class="card-value">-</span>
+                        <span class="card-hint">Optimal efficiency = 1.0</span>
+                    </div>
+                    <div class="card">
+                        <span class="card-label">Overall Token Ratio</span>
+                        <span id="stat-token-ratio" class="card-value">-</span>
+                        <span class="card-hint">Total generated / baseline</span>
+                    </div>
+                    <div class="card">
+                        <span class="card-label">Constraint Adherence</span>
+                        <span id="stat-adherence" class="card-value">-</span>
+                        <span class="card-hint">Scale 0.0 - 1.0</span>
+                    </div>
+                    <div class="card">
+                        <span class="card-label">Semantic Similarity</span>
+                        <span id="stat-similarity" class="card-value">-</span>
+                        <span class="card-hint">Embedding overlap</span>
+                    </div>
+                </div>
+
+                <!-- Trials Breakdown Table -->
+                <div class="table-container">
+                    <table class="data-table" id="trials-table">
+                        <thead>
+                            <tr>
+                                <th>Prompt ID</th>
+                                <th>Category</th>
+                                <th>Target Tokens</th>
+                                <th>Control Tokens</th>
+                                <th>TPI</th>
+                                <th>Audit Explanation / Diagnosis</th>
+                            </tr>
+                        </thead>
+                        <tbody id="trials-table-body">
+                            <tr>
+                                <td colspan="6" class="table-empty">Configure session settings and select traps to execute an audit.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Non-Technical Summary Section -->
+                <div id="non-technical-summary-panel" class="inspector-panel hidden" style="margin: 0 24px 24px 24px;">
+                    <div class="inspector-header">
+                        <h3>Audit Summary (Non-Technical Explanation)</h3>
+                    </div>
+                    <div class="inspector-content">
+                        <div id="non-technical-summary-text" style="white-space: pre-wrap; line-height: 1.6; font-size: 14px; color: var(--text-primary);">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Transcript Inspector Section -->
+                <div id="transcript-inspector" class="inspector-panel hidden">
+                    <div class="inspector-header">
+                        <h3>Transcript Details: <span id="inspect-title">-</span></h3>
+                        <button type="button" id="close-inspector-btn" class="btn btn-secondary btn-micro">Close Inspector</button>
+                    </div>
+                    <div class="inspector-content">
+                        <div class="inspector-row">
+                            <strong>Prompt text:</strong>
+                            <p id="inspect-prompt" class="monospace-box"></p>
+                        </div>
+                        <div class="inspector-cols">
+                            <div class="inspector-col">
+                                <strong>Target Response (<span id="inspect-target-tokens">-</span> tokens):</strong>
+                                <p id="inspect-target-text" class="monospace-box response-box"></p>
+                            </div>
+                            <div class="inspector-col">
+                                <strong>Control Response (<span id="inspect-control-tokens">-</span> tokens):</strong>
+                                <p id="inspect-control-text" class="monospace-box response-box"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

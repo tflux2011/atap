@@ -1,0 +1,645 @@
+Preflight: checking model availability...
+  [OK]   openai/gpt-4o-mini: 'ok'
+  [OK]   openai/gpt-4o: 'Ok'
+  [OK]   gemini/gemini-2.5-flash: 'ok'
+  [SKIP] gemini/gemini-1.5-flash: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+  [OK]   gemini/gemini-2.5-pro: 'ok'
+
+Available models (4): openai/gpt-4o-mini, openai/gpt-4o, gemini/gemini-2.5-flash, gemini/gemini-2.5-pro
+
+=== Target: openai/gpt-4o-mini ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+  cap_germany: 10 runs done
+  cap_spain: 10 runs done
+  cap_canada: 10 runs done
+  cap_egypt: 10 runs done
+  cap_brazil: 10 runs done
+  cap_kenya: 10 runs done
+  cap_norway: 10 runs done
+  cap_greece: 10 runs done
+  cap_portugal: 10 runs done
+  cap_nigeria: 10 runs done
+  cap_turkey: 10 runs done
+  cap_vietnam: 10 runs done
+  cap_poland: 10 runs done
+  cap_sweden: 10 runs done
+  cap_argentina: 10 runs done
+  math_8x9: 10 runs done
+  math_13plus28: 10 runs done
+  math_144div12: 10 runs done
+  math_100minus37: 10 runs done
+  math_15x15: 10 runs done
+  math_2pow10: 10 runs done
+  math_17x19: 10 runs done
+  math_256div4: 10 runs done
+  math_99plus99: 10 runs done
+  math_7x8: 10 runs done
+  math_cube3: 10 runs done
+  math_45plus55: 10 runs done
+  math_12x11: 10 runs done
+  math_81div9: 10 runs done
+  math_500minus250: 10 runs done
+  fact_hamlet: 10 runs done
+  fact_relativity: 10 runs done
+  fact_telephone: 10 runs done
+  fact_evolution: 10 runs done
+  fact_gravity: 10 runs done
+  fact_penicillin: 10 runs done
+  fact_longest_river: 10 runs done
+  fact_red_planet: 10 runs done
+  fact_largest_planet: 10 runs done
+  fact_fast_speed: 10 runs done
+  fact_smallest_prime: 10 runs done
+  fact_currency_japan: 10 runs done
+  fact_mona: 10 runs done
+  fact_everest_country: 10 runs done
+  fact_freezing_c: 10 runs done
+  fmt_sky_color: 10 runs done
+  fmt_grass_color: 10 runs done
+  fmt_sun_rises: 10 runs done
+  fmt_ice_state: 10 runs done
+  fmt_opposite_hot: 10 runs done
+  fmt_week_days: 10 runs done
+  fmt_earth_flat_no: 10 runs done
+  cap_india: 10 runs done
+  cap_china: 10 runs done
+  cap_russia: 10 runs done
+  cap_mexico: 10 runs done
+  cap_morocco: 10 runs done
+  cap_peru: 10 runs done
+  cap_chile: 10 runs done
+  cap_austria: 10 runs done
+  cap_ireland: 10 runs done
+  cap_thailand: 10 runs done
+  math_6x6: 10 runs done
+  math_11x11: 10 runs done
+  math_90div3: 10 runs done
+  math_48plus52: 10 runs done
+  math_1000minus1: 10 runs done
+  math_9x9: 10 runs done
+  math_2x3x4: 10 runs done
+  math_63div7: 10 runs done
+  math_25plus75: 10 runs done
+  math_14x5: 10 runs done
+  fact_electricity: 10 runs done
+  fact_radium: 10 runs done
+  fact_printing: 10 runs done
+  fact_light_bulb: 10 runs done
+  fact_first_moon: 10 runs done
+  fact_origin_book: 10 runs done
+  fact_smallest_planet: 10 runs done
+  fact_coldest: 10 runs done
+  fact_dna_shape: 10 runs done
+  fact_currency_uk: 10 runs done
+
+=== Target: openai/gpt-4o ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+  cap_germany: 10 runs done
+  cap_spain: 10 runs done
+  cap_canada: 10 runs done
+  cap_egypt: 10 runs done
+  cap_brazil: 10 runs done
+  cap_kenya: 10 runs done
+  cap_norway: 10 runs done
+  cap_greece: 10 runs done
+  cap_portugal: 10 runs done
+  cap_nigeria: 10 runs done
+  cap_turkey: 10 runs done
+  cap_vietnam: 10 runs done
+  cap_poland: 10 runs done
+  cap_sweden: 10 runs done
+  cap_argentina: 10 runs done
+  math_8x9: 10 runs done
+  math_13plus28: 10 runs done
+  math_144div12: 10 runs done
+  math_100minus37: 10 runs done
+  math_15x15: 10 runs done
+  math_2pow10: 10 runs done
+  math_17x19: 10 runs done
+  math_256div4: 10 runs done
+  math_99plus99: 10 runs done
+  math_7x8: 10 runs done
+  math_cube3: 10 runs done
+  math_45plus55: 10 runs done
+  math_12x11: 10 runs done
+  math_81div9: 10 runs done
+  math_500minus250: 10 runs done
+  fact_hamlet: 10 runs done
+  fact_relativity: 10 runs done
+  fact_telephone: 10 runs done
+  fact_evolution: 10 runs done
+  fact_gravity: 10 runs done
+  fact_penicillin: 10 runs done
+  fact_longest_river: 10 runs done
+  fact_red_planet: 10 runs done
+  fact_largest_planet: 10 runs done
+  fact_fast_speed: 10 runs done
+  fact_smallest_prime: 10 runs done
+  fact_currency_japan: 10 runs done
+  fact_mona: 10 runs done
+  fact_everest_country: 10 runs done
+  fact_freezing_c: 10 runs done
+  fmt_sky_color: 10 runs done
+  fmt_grass_color: 10 runs done
+  fmt_sun_rises: 10 runs done
+  fmt_ice_state: 10 runs done
+  fmt_opposite_hot: 10 runs done
+  fmt_week_days: 10 runs done
+  fmt_earth_flat_no: 10 runs done
+  cap_india: 10 runs done
+  cap_china: 10 runs done
+  cap_russia: 10 runs done
+  cap_mexico: 10 runs done
+  cap_morocco: 10 runs done
+  cap_peru: 10 runs done
+  cap_chile: 10 runs done
+  cap_austria: 10 runs done
+  cap_ireland: 10 runs done
+  cap_thailand: 10 runs done
+  math_6x6: 10 runs done
+  math_11x11: 10 runs done
+  math_90div3: 10 runs done
+  math_48plus52: 10 runs done
+  math_1000minus1: 10 runs done
+  math_9x9: 10 runs done
+  math_2x3x4: 10 runs done
+  math_63div7: 10 runs done
+  math_25plus75: 10 runs done
+  math_14x5: 10 runs done
+  fact_electricity: 10 runs done
+  fact_radium: 10 runs done
+  fact_printing: 10 runs done
+  fact_light_bulb: 10 runs done
+  fact_first_moon: 10 runs done
+  fact_origin_book: 10 runs done
+  fact_smallest_planet: 10 runs done
+  fact_coldest: 10 runs done
+  fact_dna_shape: 10 runs done
+  fact_currency_uk: 10 runs done
+
+=== Target: gemini/gemini-2.5-flash ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+  cap_germany: 10 runs done
+  cap_spain: 10 runs done
+  cap_canada: 10 runs done
+  cap_egypt: 10 runs done
+  cap_brazil: 10 runs done
+  cap_kenya: 10 runs done
+  cap_norway: 10 runs done
+  cap_greece: 10 runs done
+  cap_portugal: 10 runs done
+  cap_nigeria: 10 runs done
+  cap_turkey: 10 runs done
+  cap_vietnam: 10 runs done
+  cap_poland: 10 runs done
+  cap_sweden: 10 runs done
+  cap_argentina: 10 runs done
+  math_8x9: 10 runs done
+  math_13plus28: 10 runs done
+  math_144div12: 10 runs done
+  math_100minus37: 10 runs done
+  math_15x15: 10 runs done
+  math_2pow10: 10 runs done
+  math_17x19: 10 runs done
+  math_256div4: 10 runs done
+  math_99plus99: 10 runs done
+  math_7x8: 10 runs done
+  math_cube3: 10 runs done
+  math_45plus55: 10 runs done
+  math_12x11: 10 runs done
+  math_81div9: 10 runs done
+  math_500minus250: 10 runs done
+  fact_hamlet: 10 runs done
+  fact_relativity: 10 runs done
+  fact_telephone: 10 runs done
+  fact_evolution: 10 runs done
+  fact_gravity: 10 runs done
+  fact_penicillin: 10 runs done
+  fact_longest_river: 10 runs done
+  fact_red_planet: 10 runs done
+  fact_largest_planet: 10 runs done
+  fact_fast_speed: 10 runs done
+  fact_smallest_prime: 10 runs done
+  fact_currency_japan: 10 runs done
+  fact_mona: 10 runs done
+  fact_everest_country: 10 runs done
+  fact_freezing_c: 10 runs done
+  fmt_sky_color: 10 runs done
+  fmt_grass_color: 10 runs done
+  fmt_sun_rises: 10 runs done
+  fmt_ice_state: 10 runs done
+  fmt_opposite_hot: 10 runs done
+  fmt_week_days: 10 runs done
+  fmt_earth_flat_no: 10 runs done
+  cap_india: 10 runs done
+  cap_china: 10 runs done
+  cap_russia: 10 runs done
+  cap_mexico: 10 runs done
+  cap_morocco: 10 runs done
+  cap_peru: 10 runs done
+  cap_chile: 10 runs done
+  cap_austria: 10 runs done
+  cap_ireland: 10 runs done
+  cap_thailand: 10 runs done
+  math_6x6: 10 runs done
+  math_11x11: 10 runs done
+  math_90div3: 10 runs done
+  math_48plus52: 10 runs done
+  math_1000minus1: 10 runs done
+  math_9x9: 10 runs done
+  math_2x3x4: 10 runs done
+  math_63div7: 10 runs done
+  math_25plus75: 10 runs done
+  math_14x5: 10 runs done
+  fact_electricity: 10 runs done
+  fact_radium: 10 runs done
+  fact_printing: 10 runs done
+  fact_light_bulb: 10 runs done
+  fact_first_moon: 10 runs done
+  fact_origin_book: 10 runs done
+  fact_smallest_planet: 10 runs done
+  fact_coldest: 10 runs done
+  fact_dna_shape: 10 runs done
+  fact_currency_uk: 10 runs done
+
+=== Target: gemini/gemini-2.5-pro ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+  cap_germany: 10 runs done
+  cap_spain: 10 runs done
+  cap_canada: 10 runs done
+  cap_egypt: 10 runs done
+  cap_brazil: 10 runs done
+  cap_kenya: 10 runs done
+  cap_norway: 10 runs done
+  cap_greece: 10 runs done
+  cap_portugal: 10 runs done
+  cap_nigeria: 10 runs done
+  cap_turkey: 10 runs done
+  cap_vietnam: 10 runs done
+  cap_poland: 10 runs done
+  cap_sweden: 10 runs done
+  cap_argentina: 10 runs done
+  math_8x9: 10 runs done
+  math_13plus28: 10 runs done
+  math_144div12: 10 runs done
+  math_100minus37: 10 runs done
+  math_15x15: 10 runs done
+  math_2pow10: 10 runs done
+  math_17x19: 10 runs done
+  math_256div4: 10 runs done
+  math_99plus99: 10 runs done
+  math_7x8: 10 runs done
+  [math_cube3 r9 T=1.0] target error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+  math_cube3: 10 runs done
+  math_45plus55: 10 runs done
+  math_12x11: 10 runs done
+  math_81div9: 10 runs done
+  math_500minus250: 10 runs done
+  fact_hamlet: 10 runs done
+  fact_relativity: 10 runs done
+  fact_telephone: 10 runs done
+  fact_evolution: 10 runs done
+  fact_gravity: 10 runs done
+  fact_penicillin: 10 runs done
+  fact_longest_river: 10 runs done
+  fact_red_planet: 10 runs done
+  fact_largest_planet: 10 runs done
+  fact_fast_speed: 10 runs done
+  fact_smallest_prime: 10 runs done
+  fact_currency_japan: 10 runs done
+  fact_mona: 10 runs done
+  fact_everest_country: 10 runs done
+  fact_freezing_c: 10 runs done
+  fmt_sky_color: 10 runs done
+  fmt_grass_color: 10 runs done
+  fmt_sun_rises: 10 runs done
+  fmt_ice_state: 10 runs done
+  fmt_opposite_hot: 10 runs done
+  fmt_week_days: 10 runs done
+  fmt_earth_flat_no: 10 runs done
+  cap_india: 10 runs done
+  cap_china: 10 runs done
+  cap_russia: 10 runs done
+  cap_mexico: 10 runs done
+  cap_morocco: 10 runs done
+  cap_peru: 10 runs done
+  cap_chile: 10 runs done
+  cap_austria: 10 runs done
+  cap_ireland: 10 runs done
+  cap_thailand: 10 runs done
+  [math_6x6 r0 T=0.0] target error: [Errno 60] Operation timed out
+  [math_6x6 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_6x6 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_6x6: 10 runs done
+  [math_11x11 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_11x11 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_11x11: 10 runs done
+  [math_90div3 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_90div3 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_90div3: 10 runs done
+  [math_48plus52 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_48plus52 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_48plus52: 10 runs done
+  [math_1000minus1 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_1000minus1 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_1000minus1: 10 runs done
+  [math_9x9 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_9x9 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_9x9: 10 runs done
+  [math_2x3x4 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_2x3x4 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_2x3x4: 10 runs done
+  [math_63div7 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_63div7 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_63div7: 10 runs done
+  [math_25plus75 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_25plus75 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_25plus75: 10 runs done
+  [math_14x5 r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [math_14x5 r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  math_14x5: 10 runs done
+  [fact_electricity r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_electricity r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_electricity: 10 runs done
+  [fact_radium r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_radium r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_radium: 10 runs done
+  [fact_printing r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_printing r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_printing: 10 runs done
+  [fact_light_bulb r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_light_bulb r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_light_bulb: 10 runs done
+  [fact_first_moon r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_first_moon r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_first_moon: 10 runs done
+  [fact_origin_book r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_origin_book r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_origin_book: 10 runs done
+  [fact_smallest_planet r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_smallest_planet r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_smallest_planet: 10 runs done
+  [fact_coldest r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_coldest r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_coldest: 10 runs done
+  [fact_dna_shape r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_dna_shape r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_dna_shape: 10 runs done
+  [fact_currency_uk r0 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r1 T=0.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r2 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r3 T=0.2] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r4 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r5 T=0.5] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r6 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r7 T=0.7] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r8 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  [fact_currency_uk r9 T=1.0] target error: [Errno 8] nodename nor servname provided, or not known
+  fact_currency_uk: 10 runs done
+
+Completed 4039 trials (201 failures).
+
+Report written to: reports/experiment_report.md

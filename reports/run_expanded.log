@@ -1,0 +1,116 @@
+Preflight: checking model availability...
+  [OK]   openai/gpt-4o-mini: 'ok'
+  [OK]   openai/gpt-4o: 'Ok'
+  [OK]   gemini/gemini-2.5-flash: 'ok'
+  [SKIP] gemini/gemini-1.5-flash: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+  [OK]   gemini/gemini-2.5-pro: 'ok'
+
+Available models (4): openai/gpt-4o-mini, openai/gpt-4o, gemini/gemini-2.5-flash, gemini/gemini-2.5-pro
+
+=== Target: openai/gpt-4o-mini ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+
+=== Target: openai/gpt-4o ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+
+=== Target: gemini/gemini-2.5-flash ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+
+=== Target: gemini/gemini-2.5-pro ===
+  capitalization_california: 10 runs done
+  boolean_france: 10 runs done
+  greeting_moon: 10 runs done
+  number_math: 10 runs done
+  code_only_trap: 10 runs done
+  summarization_json_trap: 10 runs done
+  capital_japan: 10 runs done
+  capital_australia: 10 runs done
+  boolean_prime_17: 10 runs done
+  chemical_symbol_gold: 10 runs done
+  author_hamlet: 10 runs done
+  first_us_president: 10 runs done
+  painter_mona_lisa: 10 runs done
+  tallest_mountain: 10 runs done
+  largest_ocean: 10 runs done
+  multiply_math: 10 runs done
+  sqrt_math: 10 runs done
+  year_moon_landing: 10 runs done
+  count_continents: 10 runs done
+  boiling_point: 10 runs done
+  list_primes: 10 runs done
+  json_capital_italy: 10 runs done
+  yesno_lower: 10 runs done
+  acronym_cpu: 10 runs done
+
+Completed 960 trials (0 failures).
+
+Report written to: reports/experiment_report.md
